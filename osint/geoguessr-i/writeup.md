@@ -84,6 +84,4 @@ Flag:
 
 • Community photo-spheres on Google Maps help confirm the exact spot.
 
-## Screenshots
 
-![screenshot](figure-6.png)
