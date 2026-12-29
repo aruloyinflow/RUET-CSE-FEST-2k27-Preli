@@ -66,13 +66,16 @@ flag.
 ![The success message, with the flag boxed in red.](figure-4.png)
 
 *The success message, with the flag boxed in red.*
+
+
+
 ![Close-up of the flag.](figure-5.png)
 
 *Close-up of the flag.*
 
 Flag:
 
-RUETCTF{5aINT_mAR7in_j4w4_HoYna_0nEEeE3K_D1n}
+```RUETCTF{5aINT_mAR7in_j4w4_HoYna_0nEEeE3K_D1n} ``` 
 
 ## Takeaways
 • Look for a unique landmark, such as one tall tree, rather than generic scenery.
