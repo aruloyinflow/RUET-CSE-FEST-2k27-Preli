@@ -2,12 +2,12 @@
 
 **Category:** OSINT
 
-**Provided:** The fragment 6NiecdKt
+**Provided:** The fragment **6NiecdKt**
 
 **Goal:** Follow the trail and find the “real agent”
 
 ## Challenge Overview
-We only get a fragment, 6NiecdKt. The description says an operative has left a trail of drops across
+We only get a fragment, **6NiecdKt**. The description says an operative has left a trail of drops across
 the web, and we have to follow it and find the “real agent” playing hide and seek.
 
 Flag format: RUETCTF{...}.
@@ -111,28 +111,45 @@ Real agent real domain!!! Flag!! Take first of each!!!
 So I took the first character of every track title in order.
 ![Tracks 1 to 20 (left) and 20 to 35 (right).](figure-12.png)
 
-*Tracks 1 to 20 (left) and 20 to 35 (right).*
-
-#      Title                                       Char     #      Title                        Char
-1      Rasputin                                    R        19     Main Yahaan Hoon             M
-2      Utshorgo                                    U        20     Utshorgo                     U
-3      Ekaki Mon                                   E        21     Srotoshinni                  S
-4      Tumi                                        T        22     Icche Ghuri                  I
-5      Cheri Cheri Lady                            C        23     Chand Sifarish               C
-6      Tujhe Sochta Hoon                           T        24     _WORLD                       _
-7      For A Reason                                F        25     Pakhi                        P
-8      { The Dreamer’s Hotel }                     {        26     Labon Ko                     L
-9      Labon Ko                                    L        27     Ya Ali                       Y
-10     Icche Ghuri                                 I        28     Icche Ghuri                  I
-11     Srotoshinni                                 S        29     Na                           N
-12     Teri Yaadon Mein ...                        T        30     Ghum (Official)              G
-13     Ekaki Mon                                   E        31     _WORLD                       _
-14     Na                                          N        32     Cheri Cheri Lady             C
-15     Icche Ghuri                                 I        33     Tumi                         T
-
-16      Na                                 N      34    For A Reason                         F
-17      Ghum (Official)                    G      35    } Music of Morocco                   }
-18      _WORLD                             _
+*Tracks 1 to 35.*
+```
+#   Title                         Char
+1   Rasputin                      R
+2   Utshorgo                      U
+3   Ekaki Mon                     E
+4   Tumi                          T
+5   Cheri Cheri Lady              C
+6   Tujhe Sochta Hoon             T
+7   For A Reason                  F
+8   { The Dreamer's Hotel }       {
+9   Labon Ko                      L
+10  Icche Ghuri                   I
+11  Srotoshinni                   S
+12  Teri Yaadon Mein ...          T
+13  Ekaki Mon                     E
+14  Na                            N
+15  Icche Ghuri                   I
+16  Na                            N
+17  Ghum (Official)               G
+18  _WORLD                        _
+19  Main Yahaan Hoon              M
+20  Utshorgo                      U
+21  Srotoshinni                   S
+22  Icche Ghuri                   I
+23  Chand Sifarish                C
+24  _WLDOR                        _
+25  Pakhi                         P
+26  Labon Ko                      L
+27  Ya Ali                        Y
+28  Icche Ghuri                   I
+29  Na                            N
+30  Ghum (Official)               G
+31  _WORLD                        _
+32  Cheri Cheri Lady              C
+33  Tumi                          T
+34  For A Reason                  F
+35  } Music of Morocco            }
+```
 
 ## Getting the Flag
 Joining the characters gave the flag. It really is PLYING, not PLAYING: tracks 25 to 30 spell
@@ -141,7 +158,8 @@ versions), but the first letters are the same.
 
 Flag:
 
-RUETCTF{LISTENING_MUSIC_PLYING_CTF}
+```RUETCTF{LISTENING_MUSIC_PLYING_CTF}```
+
 Path: Pastebin 6NiecdKt → YouTube channel → Agent Finder 1:00:04 → Pastebin Mec6GUeL →
 fest Spotify → follower Agent Zero → Agent Doom → Real Domain first letters.
 
