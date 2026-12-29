@@ -8,10 +8,13 @@
 
 ## Challenge Overview
 We get only one image of a road and this riddle:
+
+```
   A frozen scene is all you see,
   But answers lie where eyes won’t be.
   Peer past the frame to find the ring,
-  And dial the prize the digits bring.
+  And dial the prize the digits bring. 
+  ```
 
 Flag format: RUETCTF{...}, with the example RUETCTF{+88012345678}, so the flag is a phone
 number with its country code.
@@ -77,21 +80,16 @@ At the matching point I rotated the view to look past the frame:
 
 The panorama was uploaded by a real estate agent (December 2025). The same overlay is on
 three neighbouring panoramas on this straight, so I could check the digits more than once, and
-they were the same each time:
-  -43.939442, 169.285252
-  -43.939357, 169.284458
-  -43.939322, 169.284196
+they were the same each time.
 
 So the number was never on a roadside sign. It is in the street view image itself, below the cropped
 part, which is the “where eyes won’t be” of the riddle.
 
 ## Getting the Flag
-The number is +64 21 76 26 09 (+64 is New Zealand’s country code). Removing the spaces to
+The number is **+64 21 76 26 09** (+64 is New Zealand’s country code). Removing the spaces to
 match the example format gave the flag.
 
-Flag:
-
-RUETCTF{+6421762609}
+Flag: ```RUETCTF{+6421762609}```
 
 ## Takeaways
 • Look around the matched location; the answer may lie outside the original frame.
