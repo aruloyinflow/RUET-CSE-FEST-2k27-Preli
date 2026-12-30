@@ -16,11 +16,14 @@ We get a 360° image of a seaside location and must drop a pin on the matching s
 the pin is close enough, the server returns the flag in an alert box.
 
 Flag format: RUETCTF{...}.
+
+
 ![The challenge card, with the task boxed in red.](figure-1.png)
 
 *The challenge card, with the task boxed in red.*
 
 ## Analysing the Challenge
+
 ![The given image, with the distant tall tree boxed in red.](figure-2.png)
 
 *The given image, with the distant tall tree boxed in red.*
@@ -51,6 +54,7 @@ against satellite and street-level imagery.
 I opened Google Maps and explored Chera Dwip, a small, rocky island at the southern tip of Saint
 Martin’s Island, Bangladesh. It has a flat coral-rock shoreline and a lone tall tree on the islet
 beyond.
+
 ![Chera Dwip on Google Maps, with the distant tall tree boxed in red.](figure-3.png)
 
 *Chera Dwip on Google Maps, with the distant tall tree boxed in red.*
@@ -73,9 +77,7 @@ flag.
 
 *Close-up of the flag.*
 
-Flag:
-
-```RUETCTF{5aINT_mAR7in_j4w4_HoYna_0nEEeE3K_D1n} ``` 
+Flag:```RUETCTF{5aINT_mAR7in_j4w4_HoYna_0nEEeE3K_D1n} ``` 
 
 ## Takeaways
 • Look for a unique landmark, such as one tall tree, rather than generic scenery.
