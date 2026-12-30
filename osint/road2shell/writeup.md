@@ -18,6 +18,8 @@ We get only one image of a road and this riddle:
 
 Flag format: RUETCTF{...}, with the example RUETCTF{+88012345678}, so the flag is a phone
 number with its country code.
+
+
 ![The given image.](figure-1.png)
 
 *The given image.*
@@ -51,6 +53,8 @@ So I moved along SH6 in the Haast valley in both directions, looking for the sam
 straight road, forest left, grass right, mountain ahead and short yellow dashes. One place matched:
 SH6 (Haast Pass Highway), just west of the Roaring Billy Falls car park and track junction.
   Coordinates: -43.939389, 169.284722 (looking west)
+
+  
 ![The matching spot in street view, with the same road, forest and mountain.](figure-2.png)
 
 *The matching spot in street view, with the same road, forest and mountain.*
@@ -68,12 +72,14 @@ At the matching point I rotated the view to look past the frame:
 
 • Down at the road: an advertisement painted onto the panorama itself by the person who
   uploaded it:
-  THINKING OF A MOVE?
+  **THINKING OF A MOVE?
   CALL NICHOLAS TODAY
   +64 21 76 26 09
 
   ONE AGENCY
-  THE PROPERTY SPECIALISTS
+  THE PROPERTY SPECIALISTS**
+
+  
 ![The panorama, with the number on the road boxed in red.](figure-3.png)
 
 *The panorama, with the number on the road boxed in red.*
